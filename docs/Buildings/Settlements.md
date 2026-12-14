@@ -4,6 +4,8 @@ A settlement is an outpost beyond the colony. You establish one by placing a fou
 
 A settlement belongs to the faction that founded it. Members of that faction build, upgrade, use its depot and run its power, no matter which faction governs the colony.
 
+![](../assets/images/settlement.jpg)
+
 ## Before you start
 
 - Be a member of the [Lawkeepers](../Factions/Lawkeepers.md) or the [Faithkeepers](../Factions/Faithkeepers.md).

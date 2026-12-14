@@ -47,6 +47,7 @@ nav:
   - Home: index.md
   - Character Setup: Character Setup.md
   - Player Menu: Player Menu.md
+  - Journal: Journal.md
   - Buildings:
     - Buildings/Basics.md
     - Settlements: Buildings/Settlements.md
@@ -100,7 +101,6 @@ nav:
       - PlayerStates/Body Hygiene.md
       - PlayerStates/Food Diet.md
   - Exploration: Exploration.md
-  - Emotes: Emotes.md
   - Heatstamps: Heatstamps.md
   
 

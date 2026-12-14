@@ -34,6 +34,13 @@ img[alt=IconSmall] {
 
 	}
 	
+img[alt=MediumImage] {
+	width: 20rem;
+	margin-left: auto;
+	margin-right: auto;
+	display: block;
+}
+
 img[alt=SmallImage] {
 	width: 10rem;
 	margin-left: auto;

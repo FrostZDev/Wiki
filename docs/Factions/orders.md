@@ -33,10 +33,12 @@ After an order is issued or cancelled, wait a few seconds before changing it aga
 
 ## Taking part
 
-- **Tracker:** while you're inside the colony, a small tracker on the right side of the screen shows the ordered resource and its progress (`collected / goal`). It's hidden when you leave the colony.
+- **Tracker:** while you're inside the colony, a small tracker on the right side of the screen shows the order and its progress. For a building order it lists every resource and whether it is still missing. It's hidden when you leave the colony.
 - **Bonus XP:** gathering the ordered resource **inside the colony** gives bonus XP. Gathering outside the colony gives normal XP.
 - **Progress:** the goal only moves when you **deliver** resources to a colony [depot](../Buildings/Resource Depot.md).
 - Items taken out of a depot don't count again when you put them back.
+
+![MediumImage](../assets/images/order_sidemenu.jpg)
 
 ## Completing an order
 

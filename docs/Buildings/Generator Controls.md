@@ -6,6 +6,8 @@ The panel has two tabs: **Controls** and **Buildings**.
 
 ## Controls
 
+![](../assets/images/generator_controls.jpg)
+
 - **START / SHUT DOWN** switches the power source on or off.
 - **Power levels:** the Generator has four power levels. Higher levels warm the buildings more but burn more coal. A level stays locked until its [upgrade](Upgrades.md) is installed, and you can't switch to a level without coal to run it. The Steam Hub has no power levels.
 - **Coal supply:** shows how much coal is in the depot, how fast the Generator burns it, and roughly how long the supply will last. Keep an eye on it: when the coal runs out, the Generator shuts down.
