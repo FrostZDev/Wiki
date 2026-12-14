@@ -1,33 +1,35 @@
-Both Tentshack and Bunkhouse are places to rest and store your personal belongings. There is limited amount of people who can claim said buildings as their home and use personal storage.
+Both Tentshack and Bunkhouse are places to rest and store your personal belongings. Only a limited number of people can claim these buildings as their home and use personal storage.
 
 ![](../assets/images/tentshack.png)
 ![](../assets/images/bunkhouse.png)
 
-In order to get personal storage player must be granted permission from the [governing](../Factions/Voting.md) faction. Once permission is granted, player can walk up to the crate in the Tentshack or one of the rooms in the Bunkhouse and claim storage via the action. This provides options to access your storage or if not needed, abandon it.
+To get personal storage, a player must be given permission by the faction that controls the area. Once permission is granted, walk up to the crate in the Tentshack or to one of the rooms in the Bunkhouse and claim storage with the action. From then on you can open your storage, or abandon it if you no longer need it.
 
 ![](../assets/images/personalstorage1.png)
 ![](../assets/images/personalstorage2.png)
+
+Both buildings are heated by the territory's [generator](generator.md) and get warmer at higher power levels.
 
 #### Tentshack Upgrades
 
 Install [upgrades](Upgrades.md) to improve your Tentshack.
 
-| Upgrade | Cost | Benefit | Requires |
-| --- | --- | --- | --- |
-| Storage | 3 Processed Wood | Unlocks personal storage for up to 10 inhabitants. | None |
-| Heating | 4 Processed Metal | Unlocks automatic heating whenever the territory's generator is running. | None |
-| Insulation | 4 Fabric | Adds 1 heat level while Heating is installed and powered. | None |
-| Improved Heating | 6 Processed Metal | Adds 2 heat levels while Heating is powered. | Heating |
+| Upgrade | Benefit | Requires |
+| --- | --- | --- |
+| Storage | Unlocks personal storage for the inhabitants. | None |
+| Heating | Connects the shack to the generator so it heats up while the generator runs. See [Generator controls](Generator%20Controls.md). | None |
+| Insulation | Makes the heated shack warmer. | Heating |
+| Improved Heating | Makes the heated shack warmer still. | Heating |
 
-With Heating installed, the Tentshack warms up automatically at any running [generator](generator.md) level. It starts at 1 heat level, plus the generator bonus and installed heat upgrades. Insulation can be installed on its own, with its warmth bonus taking effect once Heating is installed and powered. Heating adds zero coal use.
+Without Heating the Tentshack stays cold.
 
 #### Bunkhouse Upgrades
 
-The Bunkhouse uses [generator](generator.md) heating and already provides personal storage. It starts at 2 heat levels, plus the generator bonus and installed heat upgrades.
+The Bunkhouse already has personal storage and is heated by the generator from the start.
 
-| Upgrade | Cost | Benefit |
-| --- | --- | --- |
-| Insulation | 4 Fabric | Adds 2 heat levels while powered. |
-| Improved Heating | 6 Processed Metal | Adds 1 heat level while powered. |
+| Upgrade | Benefit |
+| --- | --- |
+| Insulation | Makes the Bunkhouse warmer. |
+| Improved Heating | Makes the Bunkhouse warmer. |
 
-Both upgrades can be installed independently, and their benefits combine while the generator is heating the building.
+Both upgrades can be installed independently, and their bonuses add up.

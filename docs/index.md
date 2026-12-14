@@ -12,7 +12,7 @@ And of course, anything is possible. Maybe you don’t like the mayor’s rules.
 
 ## Settlements
 
-Members of the governing faction can establish outposts beyond the colony. The [settlement guide](Buildings/Settlements.md) explains how to found one, supply its depot and build within its boundaries.
+Lawkeepers and Faithkeepers can establish outposts beyond the colony. The [settlement guide](Buildings/Settlements.md) explains how to found one, supply its depot and build within its boundaries.
 
 ## Quests
 
@@ -20,4 +20,8 @@ Track personal objectives and shared faction progress in the quest menu. The [qu
 
 ## Colony Orders
 
-Work together to fill a gathering request. The [Colony Orders guide](Factions/orders.md) explains how to contribute and earn bonus skill experience.
+Work together to fill a gathering request or gather the resources for a new building. The [Colony Orders guide](Factions/orders.md) explains how to contribute and earn bonus skill experience.
+
+## Getting started
+
+On your first spawn you pick a role and clothes in the [character setup](Character%20Setup.md). Most of your personal menus are in the [Player Menu](Player%20Menu.md).

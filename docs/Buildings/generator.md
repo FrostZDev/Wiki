@@ -1,33 +1,21 @@
-The Generator powers buildings in its territory, including the [Coal Mine](Coal Mine.md) and [Beacon](beacon.md). The [governing](../Factions/Voting.md) faction can switch it on or off and adjust its power level.
+The Generator is the heart of the colony. It powers and heats the buildings in the colony, including the [Coal Mine](Coal Mine.md) and [Beacon](beacon.md). Members of the faction that controls the colony can switch it on or off and change its power level from its [controls](Generator%20Controls.md).
+
+![](../assets/images/generator.png)
 
 ### Power and coal
 
-Level 0 powers buildings and warms shelters without using coal. Higher levels automatically draw coal from the [Resource Depot](Resource Depot.md).
-
-| Power level | Approximate running time per coal | Bonus heat for buildings |
-| --- | --- | --- |
-| 0 | No coal required | 0 |
-| 1 | 5 minutes | +1 |
-| 2 | 2 minutes 30 seconds | +2 |
-| 3 | 1 minute 40 seconds | +3 |
-
-If you try to start the Generator at a coal-consuming level or raise it to one with no fuel available, it stays in its current state. A Generator already running at levels 1–3 shuts down when it runs out of coal. The side gauges show the Generator's heat and the coal available in the depot.
+The Generator burns coal from the colony's [Resource Depot](Resource Depot.md), even at the lowest level. Higher power levels give more heat to the buildings it powers, but they burn through coal much faster. If the depot runs dry, the Generator shuts down, so keep an eye on the coal gauge.
 
 ### Heating
 
-The area around the Generator provides 3 heat levels while it is running at any power level. Generator-heated buildings have their own starting warmth, plus the bonus in the table and any installed heating upgrades. If several generators serve a territory, buildings use the highest level currently running.
+The area around a running Generator is warm. Buildings connected to it also heat up, and a higher power level makes them warmer. Heat builds up slowly after the Generator starts and fades after it stops.
 
-Heat builds up after the Generator starts and fades after it shuts down during play. After a server restart, a running Generator and its powered buildings start at their full heat for that power level.
+### Connected buildings
 
-![](../assets/images/generator.png)
+Each powered building is connected to one Generator. Open the Generator's [controls](Generator%20Controls.md) to see a map of the buildings it powers and to move a building over to another power source in the same territory.
+
+Settlements outside the colony get their power from a [Steam Hub](Steam Hub.md) instead.
+
 ### Upgrades
 
-The Generator's [upgrades](Upgrades.md) unlock higher power levels for stronger heating. Install them in order.
-
-| Upgrade | Cost | Requires |
-| --- | --- | --- |
-| Power Level 1 | 1 Steam Core | None |
-| Power Level 2 | 1 Steam Core | Power Level 1 |
-| Power Level 3 | 1 Steam Core | Power Level 2 |
-
-Installing an upgrade unlocks that power level; use the Generator's controls to raise or lower its operating level. Unlocking all three levels costs 3 Steam Cores in total.
+The Generator's [upgrades](Upgrades.md) unlock higher power levels. Each one costs a Steam Core, and they have to be installed in order.

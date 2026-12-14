@@ -1,7 +1,7 @@
-The Gathering Post provides remote heated shelter outside of the [generator's](generator.md) heat range.
+The Gathering Post is a heated shelter for workers far from the colony's centre. It is heated by the territory's [generator](generator.md) and has a workbench of its own.
 
 ![](../assets/images/gatheringpost.png)
 
 ### Upgrades
 
-Access to the resource depot can be unlock via the Resource Depot [upgrade](Upgrades.md). It allows players to put resources into the depot by accessing the wheel barrow.
+The Resource Depot [upgrade](Upgrades.md) lets players drop resources into the wheelbarrow, which sends them to the nearest resource depot.

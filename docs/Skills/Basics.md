@@ -1,15 +1,25 @@
-There are 3 types of skills
+There are 3 skill categories
 
 - [Food & Health](Food & Health.md) ![IconSkill](../assets/images/foodhealth.png)
 - [Technology](Technology.md) ![IconSkill](../assets/images/technology.png)
 - [Hunting & Exploration](Hunting & Exploration.md) ![IconSkill](../assets/images/huntingexploration.png)
 
-In order to unlock skills you need skill points. Each of the skill types has different skill points indicated by icons in the skill menu. Menu can be by default opened with `K` key (it can be changed in settings). Skill points are acquired by doing things that are connected to said skill trees. For example healing people gives experience to the [Food & Health](Food & Health.md) skill tree, hunting and venturing out into the wilderness give experience to [Hunting & Exploration](Hunting & Exploration.md) etc. Keep in mind that there is many more ways to get experience other than listed examples.
+You earn experience in a category by doing things that belong to it. Healing people gives [Food & Health](Food & Health.md) experience, hunting and venturing into the wilderness give [Hunting & Exploration](Hunting & Exploration.md) experience, and so on. There are many more ways to earn experience than these examples. Experience turns into skill points of that category.
 
-There are 5 tiers of skills in each of the skill trees. You need at least half of the skills in previous tier to unlock the next tier. To see description of the skill you need to click on a skill that you can learn. This description also shows how many skill points certain skill needs and button that allows you to unlock this particular skill.
+The skills are on the Skills tab of the [Player Menu](../Player%20Menu.md), opened with `K` by default (you can change it in the settings).
+
+## Skill trees
+
+Each category has several skill trees. A tree starts with one skill at the top, and every skill below it needs the skill above it first. Skills further down a tree cost more points. Click a skill to read its description, see its cost and learn it.
 
 ![SmallImage](../assets/images/SkillDescription.png)
 
-Skills by default unlock new abilities, recipes or improve actions such as speed of the action, yield of resources etc.
+Skills unlock new abilities and recipes, or improve actions, for example by making them faster or giving a bigger yield.
 
+## Your role
 
+During [character setup](../Character%20Setup.md) you choose a role, which is one of the three categories. You learn your own role's skills much faster than the other two. The choice is final.
+
+## Death
+
+Your skills and experience stay with you when you die. Some deaths still wipe your progress, so don't count on it.

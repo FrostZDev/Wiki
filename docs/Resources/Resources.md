@@ -1,6 +1,8 @@
 Resources are items that can be stored in the [resource depot](../Buildings/Resource Depot.md). They can be used for crafting, building, or cooking. 
 Eligible resources earn [Heatstamps](../Heatstamps.md) when you submit them at a Resource Depot.
-Only the [governing](../Factions/Voting.md) faction is allowed to withdraw resources from [resource depot](../Buildings/Resource Depot.md).
+Only the faction that controls the area is allowed to withdraw resources from a [resource depot](../Buildings/Resource Depot.md): the [governing](../Factions/Voting.md) faction in the colony, or the owning faction in a [settlement](../Buildings/Settlements.md). Ruined items can't be put into a depot.
+
+See [Gathering](Gathering.md) for how to collect raw resources.
 
 Resources are divided into types that are designated by icons
 

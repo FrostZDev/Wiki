@@ -4,7 +4,7 @@ Quests give you goals to work towards, on your own or together with your faction
 
 ## Opening the menu
 
-Press **J** to open **Quests**. You can change this key under **FROST → Open Quests** in the controls settings. Press **J** again, **Escape**, or the close button to return to the game.
+Press **J** to open the Quests tab of the [Player Menu](Player%20Menu.md). You can change this key under **FROST → Open Quests** in the controls settings. Press **J** again, **Escape**, or the close button to return to the game.
 
 ## Personal and faction quests
 
@@ -71,6 +71,8 @@ Objectives can ask you to:
 - **Reach** a place on the map. Instead of a counter, the quest shows whether you have reached the location.
 - **Hunt** animals. Only animals you kill yourself count; traps, vehicles and fire don't.
 - **Kill bandits** from the patrols in the wilderness. Killing other players never counts.
+- **Do** something specific, e.g. examine a body.
+- **Find** an event happening somewhere on the map.
 
 ## Rewards
 

@@ -45,6 +45,8 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Character Setup: Character Setup.md
+  - Player Menu: Player Menu.md
   - Buildings:
     - Buildings/Basics.md
     - Settlements: Buildings/Settlements.md
@@ -58,6 +60,7 @@ nav:
         - Buildings/Fighting Pit.md
         - Buildings/Gathering Post.md
         - Buildings/generator.md
+        - Buildings/Generator Controls.md
         - Buildings/hothouse.md
         - Buildings/Hunter's hut.md
         - Buildings/kiln.md
@@ -65,6 +68,7 @@ nav:
         - Buildings/Public House.md
         - Buildings/Resource Depot.md
         - Buildings/sawmill.md
+        - Buildings/Steam Hub.md
         - Buildings/steelworks.md
         - Buildings/Tentshack & Bunkhouse.md
         - Buildings/Wall Drill.md
@@ -78,7 +82,9 @@ nav:
       - Factions/Leaders.md
       - Factions/Voting.md
       - Factions/orders.md
-  - Resources: Resources/Resources.md
+  - Resources:
+      - Resources/Resources.md
+      - Resources/Gathering.md
   - Skills:
       - Skills/Basics.md
       - Skill trees:
@@ -93,6 +99,8 @@ nav:
       - PlayerStates/Amputation.md
       - PlayerStates/Body Hygiene.md
       - PlayerStates/Food Diet.md
+  - Exploration: Exploration.md
+  - Emotes: Emotes.md
   - Heatstamps: Heatstamps.md
   
 
